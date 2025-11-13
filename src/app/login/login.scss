@@ -1,0 +1,87 @@
+// --- Variables de Color (para consistencia) ---
+$text-color-primary: #212529;
+$text-color-secondary: #6c757d;
+$accent-color: #007bff;
+$border-color: #ced4da;
+$card-bg: #ffffff;
+
+// --- Contenedor Principal (La Tarjeta) ---
+.login-container {
+  max-width: 400px;
+  // Centra la tarjeta en la página
+  margin: 5rem auto; 
+  padding: 2.5rem 2rem;
+  background-color: $card-bg;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+}
+
+// --- Título ---
+h2 {
+  text-align: center;
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: $text-color-primary;
+  margin-top: 0;
+  margin-bottom: 2rem;
+}
+
+// --- Grupo de Formulario (Label + Input) ---
+.form-group {
+  margin-bottom: 1.25rem;
+
+  label {
+    display: block; // Hace que ocupe su propia línea
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: $text-color-secondary;
+  }
+
+  input[type="email"],
+  input[type="password"] {
+    // --- Estilo del Input ---
+    display: block;
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 1rem;
+    color: $text-color-primary;
+    border: 1px solid $border-color;
+    border-radius: 8px;
+    
+    // Quita el padding que añade "box-sizing: content-box" por defecto
+    box-sizing: border-box; 
+    
+    // Transición suave
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+
+    // --- Estado :focus (IMPORTANTE) ---
+    &:focus {
+      outline: none; // Quita el borde azul feo por defecto
+      border-color: $accent-color;
+      // Añade un "brillo" suave
+      box-shadow: 0 0 0 3px lighten($accent-color, 35%); 
+    }
+  }
+}
+
+// --- Botón de Ingresar ---
+button[type="submit"] {
+  width: 100%; // Ocupa todo el ancho
+  padding: 14px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  background-color: $accent-color;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 1rem; // Espacio extra antes del botón
+  
+  transition: background-color 0.2s ease;
+
+  &:hover {
+    // Oscurece un poco el botón al pasar el mouse
+    background-color: darken($accent-color, 10%);
+  }
+}

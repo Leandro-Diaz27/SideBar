@@ -1,0 +1,61 @@
+<nav class="sidebar-nav">
+    <ul>
+      <li>
+        <a routerLink="/main">
+          <span class="material-icons">home</span> @if (!colapsado) {
+            <span class="link-text">Inicio</span>
+          }
+        </a>
+      </li>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      
+      <li>
+        <a routerLink="/perfil">
+          <span class="material-icons">person</span> @if (!colapsado) {
+            <span class="link-text">Mi Perfil</span>
+          }
+        </a>
+      </li>
+      <li>
+        <a routerLink="/login">
+          <span class="material-icons">logout</span> @if (!colapsado) {
+            <span class="link-text">Cerrar Sesión</span>
+          }
+        </a>
+      </li>
+    </ul>
+  </nav>
+  
+  <div class="toggle-button-container">
+    <button (click)="onToggle()">
+      <span class="material-icons">chevron_left</span>
+    </button>
+  </div>

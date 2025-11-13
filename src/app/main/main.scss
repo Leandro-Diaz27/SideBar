@@ -1,0 +1,22 @@
+// Estilos de ejemplo para el contenido principal
+.dashboard-widgets {
+    display: flex;
+    gap: 20px; // Espacio entre los widgets
+    margin-top: 20px;
+  }
+  
+  .widget {
+    background-color: #007bff;
+    border: 1px solid #ddd;
+    color: #ffffff;
+    border-radius: 8px;
+    border-color: rgb(152, 154, 187);
+    padding: 16px;
+    flex: 1; // Hace que ambos widgets compartan el espacio
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  }
+
+  .dashboard-widgets :hover{
+    background-color: rgb(221, 221, 221);
+    color: #1f2b4e;
+  }

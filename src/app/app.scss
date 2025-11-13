@@ -1,0 +1,29 @@
+.main-container {
+  display: flex;
+  min-height: calc(100vh - 120px); 
+  background-color: rgb(255, 255, 255);
+}
+
+
+app-side-bar {
+  // Estado normal
+  width: 240px;
+  flex-shrink: 0; 
+  background-color: #007bff;
+  border-right: 1px solid #e0e0e0;
+  
+  // ¡Animación!
+  transition: width 0.3s ease-in-out;
+  
+  // Estilo cuando tiene la clase .colapsado
+  &.colapsado {
+    width: 80px; // Un ancho más pequeño, solo para iconos
+  }
+}
+
+.content-area {
+  flex-grow: 1;
+  padding: 24px;
+  // Añadimos una transición para que también se anime
+  transition: margin-left 0.3s ease-in-out;
+}

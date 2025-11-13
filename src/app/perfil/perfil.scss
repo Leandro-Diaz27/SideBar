@@ -1,0 +1,104 @@
+// --- Variables de Color (para consistencia) ---
+$text-color-primary: #2a425a;
+$text-color-secondary: #000000;
+$accent-color: #007bff;
+$hover-bg: #f8f9fa;
+$border-color: #e9ecef;
+$card-bg: #ffffff;
+
+// --- Contenedor Principal (Estilo Tarjeta) ---
+.perfil-usuario {
+  max-width: 700px;
+  // Centra la tarjeta en el área de contenido
+  margin: 2rem auto; 
+  background-color: $card-bg;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(128, 110, 110, 0.05);
+  overflow: hidden; // Para que el borde del header funcione bien
+}
+
+// --- Cabecera del Perfil ---
+.perfil-header {
+  display: flex;
+  align-items: center;
+  padding: 24px;
+  border-bottom: 1px solid $border-color;
+}
+
+.perfil-avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  margin-right: 20px;
+  // Evita que la imagen se estire si no es cuadrada
+  object-fit: cover; 
+}
+
+.perfil-info {
+  h2 {
+    margin: 0 0 4px 0; // Quita margen default y añade un poco abajo
+    font-size: 1.5rem; // 24px
+    font-weight: 600;
+    color: $text-color-primary;
+  }
+
+  p {
+    margin: 0;
+    font-size: 0.9rem; // 14px
+    color: $text-color-secondary;
+  }
+}
+
+// --- Lista de Opciones ---
+.perfil-opciones {
+  list-style: none;
+  // Añade padding al contenedor <ul> en lugar de a cada <li>
+  padding: 20px 24px; 
+  margin: 0;
+
+  li {
+    // Usamos esto para espaciar en lugar de los <br>
+    margin-bottom: 10px; 
+    
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  button {
+    // --- 1. Reseteo de Estilos de Botón ---
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-family: inherit; // Usa la misma fuente de la app
+    font-size: 1rem; // 16px
+    
+    // --- 2. Layout (Icono + Texto) ---
+    display: flex;
+    align-items: center;
+    width: 100%; // Hace que el botón ocupe todo el <li>
+    text-align: left;
+    
+    // --- 3. Estilo Minimalista ---
+    padding: 14px 16px;
+    color: $text-color-secondary;
+    border-radius: 8px; // Bordes suaves
+    transition: all 0.2s ease-in-out;
+
+    .material-icons {
+      margin-right: 16px;
+      color: #007bff; // Un gris para los iconos
+      transition: color 0.2s ease-in-out;
+    }
+    
+    // --- 4. Hover (Estado Interactivo) ---
+    &:hover {
+      background-color:#007bff;
+      color:#ffffff;
+      
+      .material-icons {
+        color:#ffffff;
+      }
+    }
+  }
+}
